@@ -44,6 +44,18 @@
   </tr>
   <tr>
     <td align="center">
+      <b>🤖 Automação</b><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/n8n/EA4B71" title="n8n" alt="n8n" width="45" height="45"/>
+    </td>
+    <td align="center">
+      <b>🥽 Realidade Virtual</b><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" title="Unity" alt="Unity" width="45" height="45"/>&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/meta/0467DF" title="Meta" alt="Meta" width="45" height="45"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <b>🗄️ Banco de Dados</b><br><br>
       <img src="https://cdn.simpleicons.org/mysql/4479A1" title="MySQL" alt="MySQL" width="42" height="42"/>&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" title="SQLite" alt="SQLite" width="42" height="42"/>
